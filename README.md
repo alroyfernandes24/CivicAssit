@@ -1,26 +1,84 @@
-# CivicAssist – Government Services Made Simple
+# CivicAssist
+### Government Services Made Simple
 
-CivicAssist is a citizen-focused web application built with TypeScript, Vite, HTML/CSS, and an Express + TypeScript backend that organizes Indian government service workflows, eligibility criteria, document checklists, step-by-step application guides, and official portal links.
+**CivicAssist** is a web-based platform designed to make Indian government services easier to understand and access.
 
-## Features
+Finding information about government services can sometimes be confusing. Details about eligibility, required documents, application procedures and fees are often scattered across multiple government websites.
 
-- **7 Single-Page Sections (no page reloads):** Home, Explore Services, Service Details, Application Guide, Document Checklist, Saved Services, and About.
-- **12 Indian Government Services:** PAN Card, Aadhaar Services, Passport, Voter ID, Driving Licence, Birth Certificate, Income Certificate, Caste Certificate, Ration Card, Scholarship Information, Ayushman Bharat, and EPFO Services.
-- **Live Search & Category Filtering:** Powered by Express REST endpoints (`/api/services`, `/api/services/:id`, `/api/categories`, `/api/services/search`, `/api/services/category/:category`).
-- **Browser Persistence (`localStorage`):** Saves bookmarked services, checklist completion percentage, and application guide progress across reloads.
-- **Device-Only Document Image Previews:** Uses `<input type="file" accept="image/*">` triggered on button click with MIME/size validation, instant preview, and removal — without uploading sensitive documents to any server.
-- **Transparent Verification Badges:** Clearly marks verified official fees versus state-dependent or unverified estimates.
+CivicAssist aims to simplify this experience by bringing important information together in one organised platform, helping citizens understand different government services without having to search through multiple sources.
 
-## Project Structure
+🌐 **Live Website:** [Visit CivicAssist](https://civic-assit.vercel.app/)
+
+---
+
+## ✨ Features
+
+- **Explore Government Services:** Browse information about popular Indian government services and schemes.
+- **Search Services:** Quickly find services such as PAN Card, Aadhaar, Passport, Voter ID and more.
+- **Detailed Service Information:** Understand eligibility criteria, required documents, application steps and other important details.
+- **Document Checklist:** Keep track of the documents required for different applications.
+- **Bookmarks:** Save useful government services for quick access.
+- **Application Guides:** Follow organised steps to understand different application procedures.
+- **Official Government Portals:** Access relevant official websites to complete applications.
+- **Image Upload Support:** Select images and documents directly through your device's file picker wherever required.
+- **Responsive Design:** Access the platform across desktops, laptops, tablets and mobile devices.
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| TypeScript | Frontend functionality |
+| Vite | Frontend development and build tool |
+| Node.js | Backend runtime |
+| Express.js | Backend API |
+| JSON | Government service data storage |
+| localStorage | Bookmarks and checklist progress |
+| Git & GitHub | Version control and source code hosting |
+| Vercel | Frontend hosting |
+| Render | Backend hosting |
+
+---
+
+## 🏗️ Project Architecture
+
+CivicAssist follows a frontend-backend architecture.
+
+### Frontend
+- Built using HTML, CSS and TypeScript.
+- Handles the user interface, navigation and interactions.
+- Communicates with the backend through API requests.
+- Uses browser localStorage to maintain bookmarks and document checklist progress.
+
+### Backend
+- Built using Node.js, Express.js and TypeScript.
+- Manages government service information stored in JSON files.
+- Provides REST API endpoints.
+- Processes requests and sends the required information to the frontend.
+
+### How It Works
+
+1. A user visits the CivicAssist website.
+2. The frontend sends an API request to the backend.
+3. The backend retrieves the relevant information from JSON files.
+4. The backend sends the response to the frontend.
+5. The frontend displays the requested information to the user.
+
+---
+
+## 📁 Project Structure
 
 ```text
 CivicAssist/
+│
 ├── frontend/
 │   ├── index.html
 │   ├── package.json
 │   ├── tsconfig.json
 │   ├── vite.config.ts
-│   ├── vercel.json
 │   ├── css/
 │   │   ├── style.css
 │   │   └── responsive.css
@@ -32,6 +90,7 @@ CivicAssist/
 │       ├── bookmarks.ts
 │       ├── checklist.ts
 │       └── imageUpload.ts
+│
 ├── backend/
 │   ├── package.json
 │   ├── tsconfig.json
@@ -42,68 +101,62 @@ CivicAssist/
 │       ├── services/
 │       ├── data/
 │       └── types/
+│
 ├── README.md
 └── .gitignore
 ```
 
-## Local Setup & Running
+---
 
-### 1. Install and run the Backend
+## 🌍 Live Deployment
 
-```bash
-cd backend
-npm install
-npm run dev
-```
+CivicAssist is deployed using the following platforms:
 
-The backend runs on `http://localhost:5000` by default (configurable via `PORT`).
+| Platform | Usage |
+|---|---|
+| Vercel | Frontend hosting |
+| Render | Backend API hosting |
+| GitHub | Source code repository |
 
-To build and run compiled JavaScript:
+The frontend and backend are deployed separately and communicate through REST API requests.
 
-```bash
-npm run build
-npm start
-```
+Users can access CivicAssist directly through the live website without installing any software or configuring a development environment.
 
-### 2. Install and run the Frontend
+**🚀 [Explore CivicAssist](https://civic-assit.vercel.app/)**
 
-Open a second terminal:
+---
 
-```bash
-cd frontend
-npm install
-npm run dev
-```
+## 🎯 Project Objective
 
-The frontend runs on `http://localhost:5173` and proxies `/api` requests to `http://localhost:5000`.
+The main objective of CivicAssist is to make government service information more accessible, understandable and organised for citizens.
 
-To build for production:
+Instead of navigating through multiple websites just to understand an application process, users can explore important information in one place, prepare their required documents and access the relevant official government portals when they are ready to apply.
 
-```bash
-npm run build
-```
+The project focuses on simplifying access to information rather than replacing official government platforms.
 
-## API Endpoints
+---
 
-- `GET /api/health` – Server health check
-- `GET /api/services` – List all 12 government services
-- `GET /api/services/:id` – Fetch full details for a service
-- `GET /api/categories` – List service categories with counts
-- `GET /api/services/search?query=pan` – Search services by keyword
-- `GET /api/services/category/:category` – Filter services by category
+## 🔮 Future Improvements
 
-## Deployment Guide (Render + Vercel)
+Some improvements planned for future versions include:
 
-### Backend on Render (Web Service)
-1. Create a new **Web Service** on Render pointing to this repository.
-2. Set **Root Directory** to `backend`.
-3. Set **Build Command** to `npm install && npm run build`.
-4. Set **Start Command** to `npm start`.
-5. Optional environment variable: `FRONTEND_URL` set to your Vercel domain (e.g. `https://civicassist.vercel.app`). If omitted, CORS defaults to `*`.
+- Adding more government services and schemes.
+- Introducing multilingual support for Indian languages.
+- Improving information verification and update tracking.
+- Expanding application guides and document assistance.
+- Adding more accessibility features.
+- Improving the overall user experience.
 
-### Frontend on Vercel
-1. Import this repository into Vercel.
-2. Set **Root Directory** to `frontend`.
-3. Vercel automatically detects Vite (`Build Command`: `npm run build`, `Output Directory`: `dist`).
-4. Add Environment Variable `VITE_API_BASE_URL` pointing to your Render backend URL (e.g. `https://your-render-service.onrender.com/api`).
-5. Deploy. `frontend/vercel.json` is included for clean routing.
+---
+
+## ⚠️ Disclaimer
+
+CivicAssist is an independent informational platform and is not affiliated with, endorsed by or operated by the Government of India or any government department.
+
+The information provided is intended for general guidance only. Eligibility criteria, required documents, fees and processing times may change. Users should always verify the latest information through the relevant official government portals before applying.
+
+CivicAssist does not directly process government applications or issue government documents.
+
+---
+
+### Built with the goal of making government services simpler and more accessible for everyone.
