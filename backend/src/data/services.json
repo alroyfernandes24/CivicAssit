@@ -1,0 +1,979 @@
+[
+  {
+    "id": "pan-card",
+    "name": "PAN Card",
+    "shortName": "PAN Card",
+    "category": "Identity & Tax",
+    "popular": true,
+    "authority": "Income Tax Department (Protean eGov / UTIITSL)",
+    "summary": "Apply for a new Permanent Account Number (PAN), instant e-PAN, or request corrections and reprints.",
+    "description": "Permanent Account Number (PAN) is a 10-character alphanumeric identifier issued by the Income Tax Department of India. It is mandatory for filing income tax returns, high-value financial transactions, and opening bank accounts.",
+    "eligibility": [
+      "Indian citizens, NRIs, and foreign entities engaged in taxable financial transactions in India.",
+      "Individuals, HUFs, companies, firms, and trusts can apply.",
+      "Minors can apply through a parent or legal guardian."
+    ],
+    "documents": [
+      {
+        "id": "pan-poi",
+        "name": "Proof of Identity",
+        "description": "Aadhaar Card, Passport, Voter ID, or Driving Licence.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "pan-poa",
+        "name": "Proof of Address",
+        "description": "Aadhaar Card, recent utility bill, bank statement, or Passport.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "pan-dob",
+        "name": "Proof of Date of Birth",
+        "description": "Birth Certificate, Matriculation mark sheet, Passport, or Aadhaar Card.",
+        "required": true
+      },
+      {
+        "id": "pan-photo",
+        "name": "Passport-size Photograph",
+        "description": "Recent colour photograph matching portal specifications (skipped in Aadhaar e-KYC instant e-PAN).",
+        "required": false,
+        "requiresImageUpload": true
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Choose Application Mode",
+        "description": "Select Instant e-PAN on the Income Tax e-Filing portal (free with Aadhaar OTP) or Form 49A on Protean/UTIITSL for a physical PAN card.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Fill Personal & Contact Details",
+        "description": "Enter your name, date of birth, Aadhaar number, and communication address accurately.",
+        "estimatedTime": "10 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Verify via e-KYC or Upload Documents",
+        "description": "Authenticate via Aadhaar OTP for paperless processing or upload scanned proof images.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Pay Fee & Save Acknowledgement",
+        "description": "Complete online fee payment (if applying for physical PAN) and save the 15-digit acknowledgement number to track dispatch.",
+        "estimatedTime": "5 mins"
+      }
+    ],
+    "fees": [
+      {
+        "label": "Instant e-PAN (Income Tax e-Filing Portal)",
+        "amount": "Free",
+        "verified": true
+      },
+      {
+        "label": "Physical PAN Card (Indian communication address, paperless/e-KYC)",
+        "amount": "₹107 (incl. GST)",
+        "verified": true
+      },
+      {
+        "label": "Physical PAN Card (Foreign communication address)",
+        "amount": "₹1,017 (incl. GST)",
+        "verified": true
+      },
+      {
+        "label": "Physical PAN Reprint / Correction (India)",
+        "amount": "₹50 + applicable taxes (verify exact total at checkout)",
+        "verified": false,
+        "note": "Exact GST-inclusive checkout amount may vary by portal (Protean vs UTIITSL)."
+      }
+    ],
+    "processingTime": "Instant to 15 days (unverified for postal delivery delays)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://www.incometax.gov.in/iec/foportal/",
+    "verificationNote": "Official portals: incometax.gov.in (Instant e-PAN), onlineservices.nsdl.com (Protean), and pan.utiitsl.com. Fee slabs verified against Protean/Income Tax guidelines; verify exact reprint taxes on portal."
+  },
+  {
+    "id": "aadhaar-services",
+    "name": "Aadhaar Services",
+    "shortName": "Aadhaar",
+    "category": "Identity & Tax",
+    "popular": true,
+    "authority": "Unique Identification Authority of India (UIDAI)",
+    "summary": "Enrol for Aadhaar, update address or documents online, book centre appointments, and order Aadhaar PVC cards.",
+    "description": "Aadhaar is a 12-digit unique identity number issued by UIDAI based on biometric and demographic data. Residents can update address and supporting documents via myAadhaar or visit an Aadhaar Seva Kendra for biometric updates.",
+    "eligibility": [
+      "Any resident of India (including newborns and children) who has resided in India for 182 days or more in the preceding 12 months.",
+      "NRIs with a valid Indian passport can also enrol without the 182-day residency requirement."
+    ],
+    "documents": [
+      {
+        "id": "aadhaar-poi",
+        "name": "Proof of Identity (PoI)",
+        "description": "Passport, PAN Card, Voter ID, or Driving Licence (for enrolment or updates).",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "aadhaar-poa",
+        "name": "Proof of Address (PoA)",
+        "description": "Passport, bank statement, electricity/water bill, or ration card.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "aadhaar-dob",
+        "name": "Proof of Date of Birth",
+        "description": "Birth Certificate or SSLC/Matriculation certificate (for new enrolment or DOB update).",
+        "required": false
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Visit myAadhaar Portal",
+        "description": "Sign in at myaadhaar.uidai.gov.in using your Aadhaar number and registered mobile OTP.",
+        "estimatedTime": "3 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Select Service or Book Appointment",
+        "description": "Choose Document Update / Address Update online, or book an Aadhaar Seva Kendra slot for mobile/biometric updates.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Upload Supporting Documents",
+        "description": "Upload clear scans/photos of UIDAI-accepted PoI/PoA documents or carry originals to the centre.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Track SRN / URN Status",
+        "description": "Save the Service Request Number (SRN) or Update Request Number (URN) and download e-Aadhaar once approved.",
+        "estimatedTime": "5 mins"
+      }
+    ],
+    "fees": [
+      {
+        "label": "New Aadhaar Enrolment",
+        "amount": "Free",
+        "verified": true
+      },
+      {
+        "label": "Mandatory Biometric Update (Children ages 5 & 15)",
+        "amount": "Free",
+        "verified": true
+      },
+      {
+        "label": "Demographic Update at Aadhaar Centre",
+        "amount": "₹75 (check UIDAI schedule for current applicable fee)",
+        "verified": false,
+        "note": "UIDAI periodically revises service charges and online document update fee waivers."
+      },
+      {
+        "label": "Biometric Update at Aadhaar Centre",
+        "amount": "₹125 (check UIDAI schedule for current applicable fee)",
+        "verified": false,
+        "note": "Verify current rate on uidai.gov.in before visiting."
+      },
+      {
+        "label": "Aadhaar PVC Card Order",
+        "amount": "₹75 (inclusive of GST & speed post; verify current rate on myAadhaar)",
+        "verified": false
+      }
+    ],
+    "processingTime": "Up to 30–90 days depending on verification (unverified)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://myaadhaar.uidai.gov.in/",
+    "verificationNote": "Check official UIDAI fee schedule and accepted document list on uidai.gov.in before submission."
+  },
+  {
+    "id": "passport",
+    "name": "Passport",
+    "shortName": "Passport",
+    "category": "Travel & Mobility",
+    "popular": true,
+    "authority": "Ministry of External Affairs (Passport Seva)",
+    "summary": "Apply for a fresh Indian passport, reissue/renewal, Tatkaal processing, or Police Clearance Certificate.",
+    "description": "Passport Seva enables Indian citizens to apply online for fresh passports or renewals, schedule appointments at Passport Seva Kendras (PSK) or Post Office PSKs, and track police verification and printing status.",
+    "eligibility": [
+      "Indian citizens by birth, descent, registration, or naturalisation.",
+      "Applicants under 18 years require parental/guardian consent."
+    ],
+    "documents": [
+      {
+        "id": "passport-poa",
+        "name": "Proof of Present Address",
+        "description": "Aadhaar Card, utility bill, registered rent agreement, or bank passbook.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "passport-dob",
+        "name": "Proof of Date of Birth",
+        "description": "Birth Certificate, PAN Card, Aadhaar Card, or Matriculation certificate.",
+        "required": true
+      },
+      {
+        "id": "passport-ecr",
+        "name": "Non-ECR Eligibility Proof (if applicable)",
+        "description": "10th pass certificate or higher educational qualification for Non-ECR category.",
+        "required": false
+      },
+      {
+        "id": "passport-old",
+        "name": "Existing Passport (for Renewal/Reissue)",
+        "description": "Original old passport and self-attested copies of first and last two pages.",
+        "required": false
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Register on Passport Seva",
+        "description": "Create an account on passportindia.gov.in and select Fresh Passport or Reissue.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Complete Online Application Form",
+        "description": "Fill personal, family, address, and emergency contact details carefully.",
+        "estimatedTime": "15 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Pay Fee & Book PSK/POPSK Slot",
+        "description": "Pay application fee online and book an appointment at your nearest Passport Seva Kendra.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Visit PSK & Complete Police Verification",
+        "description": "Carry original documents for biometrics and verification at PSK, followed by police verification if required.",
+        "estimatedTime": "1–2 hours at PSK"
+      }
+    ],
+    "fees": [
+      {
+        "label": "Fresh / Reissue Adult Passport (36 pages, Normal)",
+        "amount": "Check Passport Seva Fee Calculator (₹1,500–₹2,500 depending on current MEA rules)",
+        "verified": false,
+        "note": "Fee revisions under Passports Rules depend on booklet type, age, and scheme; verify on passportindia.gov.in."
+      },
+      {
+        "label": "Tatkaal Processing Additional Fee",
+        "amount": "Verify exact Tatkaal surcharge on official Fee Calculator",
+        "verified": false
+      }
+    ],
+    "processingTime": "Varies by Normal vs Tatkaal and police verification (unverified)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://www.passportindia.gov.in/",
+    "verificationNote": "Always confirm exact passport fees and Document Advisor requirements on passportindia.gov.in."
+  },
+  {
+    "id": "voter-id",
+    "name": "Voter ID",
+    "shortName": "Voter ID",
+    "category": "Identity & Tax",
+    "popular": true,
+    "authority": "Election Commission of India (ECI)",
+    "summary": "Register as a new voter (Form 6), update constituency or details (Form 8), and download digital e-EPIC.",
+    "description": "The Electors Photo Identity Card (EPIC) is issued by the Election Commission of India to eligible Indian citizens aged 18 and above, enabling them to cast votes and verify electoral roll entries.",
+    "eligibility": [
+      "Citizen of India aged 18 years or above on the qualifying date.",
+      "Ordinary resident of the constituency where applying.",
+      "Not disqualified under any law relating to elections."
+    ],
+    "documents": [
+      {
+        "id": "voter-photo",
+        "name": "Passport-size Colour Photograph",
+        "description": "Recent front-facing photograph against a light background.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "voter-age",
+        "name": "Proof of Age",
+        "description": "Birth Certificate, Aadhaar Card, PAN Card, Driving Licence, or Class 10/12 certificate.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "voter-address",
+        "name": "Proof of Ordinary Residence",
+        "description": "Aadhaar Card, utility bill, bank passbook, Passport, or registered rent deed.",
+        "required": true,
+        "requiresImageUpload": true
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Sign In to Voters' Service Portal",
+        "description": "Create or log in to your account on voters.eci.gov.in using your mobile number.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Submit Form 6 or Form 8",
+        "description": "Choose Form 6 for new registration or Form 8 for shifting residence / correction of entries.",
+        "estimatedTime": "10 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Upload Photo & Supporting Proofs",
+        "description": "Upload clear digital copies of your photograph, age proof, and address proof.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "BLO Verification & e-EPIC Download",
+        "description": "Track your reference ID through Booth Level Officer verification and download your e-EPIC once generated.",
+        "estimatedTime": "5 mins"
+      }
+    ],
+    "fees": [
+      {
+        "label": "New Voter Registration (Form 6) & Corrections (Form 8)",
+        "amount": "Free",
+        "verified": true
+      },
+      {
+        "label": "e-EPIC Download",
+        "amount": "Free",
+        "verified": true
+      }
+    ],
+    "processingTime": "Typically 15–45 days subject to BLO verification (unverified)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://voters.eci.gov.in/",
+    "verificationNote": "Voter registration and e-EPIC services on voters.eci.gov.in are free of cost."
+  },
+  {
+    "id": "driving-licence",
+    "name": "Driving Licence",
+    "shortName": "Driving Licence",
+    "category": "Travel & Mobility",
+    "popular": true,
+    "authority": "Ministry of Road Transport and Highways (Parivahan Sarathi) & State RTOs",
+    "summary": "Apply for a Learner's Licence, permanent Driving Licence, renewal, or International Driving Permit.",
+    "description": "Driving Licences in India are issued by State Regional Transport Offices (RTOs) via the unified Sarathi Parivahan portal. Applicants first obtain a Learner's Licence before taking the practical driving test for a permanent licence.",
+    "eligibility": [
+      "Minimum age 18 years for private motor vehicles with gear (16 years for gearless vehicles up to 50cc with guardian consent).",
+      "Minimum age 20 years for commercial/transport vehicles.",
+      "Medically fit and familiar with traffic rules."
+    ],
+    "documents": [
+      {
+        "id": "dl-age",
+        "name": "Proof of Age",
+        "description": "Aadhaar Card, Birth Certificate, PAN Card, Passport, or school certificate.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "dl-address",
+        "name": "Proof of Address",
+        "description": "Aadhaar Card, Voter ID, Passport, or utility bill.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "dl-photo",
+        "name": "Photograph & Signature Scan",
+        "description": "Passport-size photograph and white-paper signature image.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "dl-medical",
+        "name": "Form 1 / Form 1A Medical Certificate",
+        "description": "Self-declaration (Form 1) or doctor-certified Form 1A (mandatory for age 40+ or transport licences).",
+        "required": false
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Apply for Learner's Licence (LL)",
+        "description": "Select your state on sarathi.parivahan.gov.in, fill the LL form, and complete Aadhaar e-KYC or upload proofs.",
+        "estimatedTime": "15 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Pass Online/RTO LL Knowledge Test",
+        "description": "Complete the road-signs and traffic rules test online (if contactless in your state) or at the RTO.",
+        "estimatedTime": "20 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Apply for Permanent DL After 30 Days",
+        "description": "Hold the LL for at least 30 days (within 180 days validity) and book a driving test slot.",
+        "estimatedTime": "10 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Appear for Driving Test & Receive DL",
+        "description": "Pass the RTO track test; your smart card DL is dispatched and digital DL becomes available on DigiLocker/mParivahan.",
+        "estimatedTime": "1 hour at RTO"
+      }
+    ],
+    "fees": [
+      {
+        "label": "Learner's Licence Application / Test",
+        "amount": "₹150 baseline + state smart card/service fee",
+        "verified": false,
+        "note": "Central baseline per CMVR Rule 32; exact state user charges vary by RTO."
+      },
+      {
+        "label": "Permanent Driving Licence Test & Issuance",
+        "amount": "₹300 test + ₹200 issuance + state charges",
+        "verified": false,
+        "note": "Total varies by number of vehicle classes and state RTO portal fees."
+      },
+      {
+        "label": "International Driving Permit (IDP)",
+        "amount": "₹1,000 + state charges (verify on Parivahan)",
+        "verified": false
+      }
+    ],
+    "processingTime": "30 days minimum LL holding period + 7–30 days after test (unverified)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://parivahan.gov.in/",
+    "verificationNote": "State RTO smart-card and service fees vary across states; verify exact payable amount on sarathi.parivahan.gov.in."
+  },
+  {
+    "id": "birth-certificate",
+    "name": "Birth Certificate",
+    "shortName": "Birth Certificate",
+    "category": "Civil & Certificates",
+    "popular": false,
+    "authority": "Office of the Registrar General, India (CRS) & Municipal/Panchayat Bodies",
+    "summary": "Register a birth and obtain an official Birth Certificate through the Civil Registration System or state e-District portals.",
+    "description": "A Birth Certificate is an official record of birth issued under the Registration of Births and Deaths Act, 1969. Hospital births are usually reported directly to the local registrar, while home births or delayed registrations require parent/guardian submission.",
+    "eligibility": [
+      "Parents or legal guardians of a newborn child born in India.",
+      "Citizens seeking certified copies or delayed registration via municipal/revenue authorities."
+    ],
+    "documents": [
+      {
+        "id": "birth-hospital",
+        "name": "Hospital Discharge Summary / Birth Slip",
+        "description": "Official record issued by the hospital or medical institution.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "birth-parents-id",
+        "name": "Parents' Identity & Address Proofs",
+        "description": "Aadhaar Card, Passport, or Voter ID of both parents.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "birth-affidavit",
+        "name": "Delayed Registration Affidavit (if applicable)",
+        "description": "Magistrate/SDM order and affidavit if registering beyond statutory timeframe.",
+        "required": false
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Confirm Reporting Window",
+        "description": "Births must normally be reported within 21 days to the local registrar (Municipality/Gram Panchayat).",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Access CRS or State Portal",
+        "description": "Visit crsorgi.gov.in or your state municipal/e-District portal to fill or search the birth registration record.",
+        "estimatedTime": "10 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Submit Details & Add Child Name",
+        "description": "Provide parent details, hospital reference, and child's name (if not entered at birth).",
+        "estimatedTime": "10 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Download Digitally Signed Certificate",
+        "description": "Once verified by the Registrar, download the QR-verified certificate or collect a copy from the local office.",
+        "estimatedTime": "5 mins"
+      }
+    ],
+    "fees": [
+      {
+        "label": "Registration within 21 days",
+        "amount": "Free (first copy usually free; verify local municipal rules)",
+        "verified": false,
+        "note": "Municipal corporations and states charge nominal late fees for delayed registration after 21 days / 1 year."
+      },
+      {
+        "label": "Additional Copies / Delayed Registration",
+        "amount": "Varies by state & municipal body",
+        "verified": false
+      }
+    ],
+    "processingTime": "7–30 days depending on municipality (unverified)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://crsorgi.gov.in/",
+    "verificationNote": "Procedures and late fees vary by State Rules and local Municipal/Panchayat bodies."
+  },
+  {
+    "id": "income-certificate",
+    "name": "Income Certificate",
+    "shortName": "Income Certificate",
+    "category": "Civil & Certificates",
+    "popular": false,
+    "authority": "State Revenue / Tehsildar Departments (State e-District / ServicePlus)",
+    "summary": "Obtain an official annual family income certificate for scholarships, fee concessions, and welfare schemes.",
+    "description": "An Income Certificate is issued by state revenue authorities (Tehsildar, Revenue Officer, or District Magistrate) certifying the annual income of a household from all sources.",
+    "eligibility": [
+      "Permanent or ordinary residents of the respective state/union territory.",
+      "Required for students, EWS/welfare applicants, and subsidy beneficiaries."
+    ],
+    "documents": [
+      {
+        "id": "income-id",
+        "name": "Identity & Address Proof",
+        "description": "Aadhaar Card, Voter ID, or Ration Card.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "income-salary",
+        "name": "Income Proof",
+        "description": "Salary slips, Form 16, ITR, employer certificate, or self-declaration affidavit.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "income-photo",
+        "name": "Applicant Photograph",
+        "description": "Recent passport-size photograph.",
+        "required": true,
+        "requiresImageUpload": true
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Open State e-District / ServicePlus",
+        "description": "Visit serviceplus.gov.in or your state's official e-District portal and register as a citizen.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Fill Income & Family Details",
+        "description": "Enter household members, occupation, and annual income breakdown accurately.",
+        "estimatedTime": "10 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Upload Supporting Proofs",
+        "description": "Attach scanned copies of identity proof, address proof, and income declaration.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Revenue Verification & Download",
+        "description": "After Tehsildar/Patwari verification, download the digitally signed certificate from the portal.",
+        "estimatedTime": "5 mins"
+      }
+    ],
+    "fees": [
+      {
+        "label": "State e-District / CSC Application Fee",
+        "amount": "Varies by state (typically ₹0–₹50; check state e-District portal)",
+        "verified": false,
+        "note": "Each state sets its own e-District and Common Service Centre user charges."
+      }
+    ],
+    "processingTime": "7–21 working days depending on state SLA (unverified)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://serviceplus.gov.in/",
+    "verificationNote": "Issued at the state level; check your state e-District portal for exact fees, validity period, and required affidavits."
+  },
+  {
+    "id": "caste-certificate",
+    "name": "Caste Certificate",
+    "shortName": "Caste Certificate",
+    "category": "Civil & Certificates",
+    "popular": false,
+    "authority": "State Revenue / Social Welfare Departments (e-District / ServicePlus)",
+    "summary": "Apply for an SC, ST, or OBC community certificate for education admissions, jobs, and welfare reservations.",
+    "description": "A Caste/Community Certificate officially certifies an individual's belonging to a Scheduled Caste (SC), Scheduled Tribe (ST), or Other Backward Class (OBC) recognised by state or central lists.",
+    "eligibility": [
+      "Indian citizens belonging to communities notified in the state or central SC/ST/OBC list.",
+      "Applicants residing in the issuing state/UT (or applying via parental origin proof as per state rules)."
+    ],
+    "documents": [
+      {
+        "id": "caste-id",
+        "name": "Identity & Residence Proof",
+        "description": "Aadhaar Card, Voter ID, Ration Card, or domicile proof.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "caste-lineage",
+        "name": "Caste / Lineage Evidence",
+        "description": "Father's/relative's caste certificate, school leaving certificate, or revenue land record.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "caste-affidavit",
+        "name": "Self-Declaration / Application Form",
+        "description": "Signed application and state-prescribed declaration (plus income proof for OBC Non-Creamy Layer).",
+        "required": true
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Select State e-District Portal",
+        "description": "Log in to your state e-District portal or serviceplus.gov.in and choose Caste/Community Certificate.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Enter Community & Family Details",
+        "description": "Fill applicant details, exact sub-caste name as notified, and parental details.",
+        "estimatedTime": "10 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Upload Lineage & ID Proofs",
+        "description": "Upload scans of address proof, photo, and family caste/revenue evidence.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Track Verification & Download",
+        "description": "Field verification is conducted by local revenue officials before digital issuance.",
+        "estimatedTime": "5 mins"
+      }
+    ],
+    "fees": [
+      {
+        "label": "Application / Processing Charge",
+        "amount": "Varies by state (verify on state e-District portal)",
+        "verified": false,
+        "note": "Many states waive or charge nominal portal fees."
+      }
+    ],
+    "processingTime": "15–30 days depending on state revenue verification (unverified)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://serviceplus.gov.in/",
+    "verificationNote": "Check central vs state OBC Non-Creamy Layer formats and state e-District requirements."
+  },
+  {
+    "id": "ration-card",
+    "name": "Ration Card",
+    "shortName": "Ration Card",
+    "category": "Welfare & Healthcare",
+    "popular": false,
+    "authority": "Department of Food & Public Distribution (NFSA) & State Food Departments",
+    "summary": "Apply for a new Ration Card, add or remove family members, and use One Nation One Ration Card portability.",
+    "description": "Ration Cards are issued by state governments under the National Food Security Act (NFSA) to provide subsidised food grains through Fair Price Shops and serve as an important household record.",
+    "eligibility": [
+      "Indian households residing in the state without an existing active ration card.",
+      "Income and priority category criteria (AAY / PHH) are determined by state food departments."
+    ],
+    "documents": [
+      {
+        "id": "ration-aadhaar",
+        "name": "Aadhaar Cards of All Family Members",
+        "description": "Mandatory for e-KYC seeding under NFSA.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "ration-address",
+        "name": "Proof of Residence",
+        "description": "Electricity/water bill, rent agreement, or Voter ID.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "ration-photo",
+        "name": "Head of Family Photograph",
+        "description": "Passport-size photograph (usually the eldest female member is designated Head of Family under NFSA).",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "ration-income",
+        "name": "Household Income Proof / Bank Passbook",
+        "description": "Income certificate or bank account details if requested by the state portal.",
+        "required": false
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Locate Your State Food Portal",
+        "description": "Visit nfsa.gov.in to open your state's Food & Civil Supplies portal or use UMANG/state e-District.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Fill Household & Member Details",
+        "description": "Enter details of the Head of Family and all household members with Aadhaar numbers.",
+        "estimatedTime": "15 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Upload Proofs & Complete e-KYC",
+        "description": "Upload address proof, family photo, and complete biometric/OTP e-KYC if prompted.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Verification & Card Issuance",
+        "description": "Track application status online until approved by the Food Inspector.",
+        "estimatedTime": "5 mins"
+      }
+    ],
+    "fees": [
+      {
+        "label": "Ration Card Application / Modification",
+        "amount": "Varies by state (often free or nominal state fee; check state portal)",
+        "verified": false
+      }
+    ],
+    "processingTime": "15–30 days depending on state verification (unverified)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://nfsa.gov.in/",
+    "verificationNote": "Ration card applications and fee structures are managed individually by State Food & Civil Supplies Departments."
+  },
+  {
+    "id": "scholarship-information",
+    "name": "Scholarship Information",
+    "shortName": "Scholarships",
+    "category": "Education & Employment",
+    "popular": true,
+    "authority": "National Scholarship Portal (NSP) — Ministry of Electronics & IT / Respective Ministries",
+    "summary": "Register for One Time Registration (OTR) and apply for Central, State, and UGC/AICTE scholarships.",
+    "description": "The National Scholarship Portal (NSP) is a one-stop digital platform for pre-matric, post-matric, merit-cum-means, and higher-education scholarships funded by Central Ministries, State Governments, and UGC/AICTE.",
+    "eligibility": [
+      "Students enrolled in recognised schools, colleges, or universities in India.",
+      "Specific income ceilings, category, and minimum academic mark criteria vary per scheme."
+    ],
+    "documents": [
+      {
+        "id": "nsp-aadhaar",
+        "name": "Aadhaar Card / OTR ID",
+        "description": "Required for One Time Registration (OTR) and Aadhaar-based DBT.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "nsp-income",
+        "name": "Family Income Certificate",
+        "description": "Valid income certificate issued by competent state authority.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "nsp-marks",
+        "name": "Previous Year Mark Sheet & Fee Receipt",
+        "description": "Attested mark sheet of last qualifying exam and current institution bonafide/fee receipt.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "nsp-bank",
+        "name": "Aadhaar-Seeded Bank Account",
+        "description": "Active bank account in student's name linked with NPCI/Aadhaar for DBT.",
+        "required": true
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Complete One Time Registration (OTR)",
+        "description": "Generate your permanent 14-digit OTR number on scholarships.gov.in using Aadhaar face/OTP e-KYC.",
+        "estimatedTime": "10 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Select Eligible Scholarship Scheme",
+        "description": "Log in with OTR and check eligible central, UGC, AICTE, or state schemes.",
+        "estimatedTime": "10 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Submit Academic Details & Documents",
+        "description": "Enter institute details, marks, bank details, and upload required documents where mandated.",
+        "estimatedTime": "15 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Institute Verification & DBT Tracking",
+        "description": "Ensure your school/college nodal officer verifies the form before the scheme deadline and track payment on PFMS/NSP.",
+        "estimatedTime": "5 mins"
+      }
+    ],
+    "fees": [
+      {
+        "label": "NSP Registration & Application",
+        "amount": "Free",
+        "verified": true
+      }
+    ],
+    "processingTime": "Disbursed as per ministry academic-year cycles (unverified)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://scholarships.gov.in/",
+    "verificationNote": "Check exact scheme guidelines, deadlines, and document upload thresholds on scholarships.gov.in."
+  },
+  {
+    "id": "ayushman-bharat",
+    "name": "Ayushman Bharat",
+    "shortName": "Ayushman Bharat",
+    "category": "Welfare & Healthcare",
+    "popular": false,
+    "authority": "National Health Authority (NHA)",
+    "summary": "Check PM-JAY eligibility, complete e-KYC to download Ayushman Card, and locate empanelled hospitals.",
+    "description": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY) provides cashless secondary and tertiary hospitalisation cover of up to ₹5 lakh per eligible family per year across public and empanelled private hospitals.",
+    "eligibility": [
+      "Families listed in SECC 2011 deprivation/occupational categories or state-extended beneficiary databases.",
+      "Senior citizens aged 70+ covered under the Ayushman Vaya Vandana extension regardless of income (verify active rollout terms on NHA portal)."
+    ],
+    "documents": [
+      {
+        "id": "pmjay-aadhaar",
+        "name": "Aadhaar Card",
+        "description": "Required for beneficiary identity verification and e-KYC.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "pmjay-family",
+        "name": "Ration Card / Family ID",
+        "description": "NFSA Ration Card or PM letter to verify family linkage.",
+        "required": false,
+        "requiresImageUpload": true
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Eligibility on Beneficiary Portal",
+        "description": "Visit beneficiary.nha.gov.in, verify mobile OTP, and search by Aadhaar, Name, or Ration Card.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Complete e-KYC Authentication",
+        "description": "Verify identity via Aadhaar OTP, fingerprint, or iris/face authentication.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Download Ayushman Card",
+        "description": "Once e-KYC is approved, download your digital Ayushman Card directly from the portal or Ayushman App.",
+        "estimatedTime": "3 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Use at Empanelled Hospitals",
+        "description": "Present your Ayushman Card and Aadhaar at the Ayushman Mitra desk in any empanelled hospital.",
+        "estimatedTime": "10 mins"
+      }
+    ],
+    "fees": [
+      {
+        "label": "Eligibility Check, e-KYC & Card Download",
+        "amount": "Free",
+        "verified": true
+      }
+    ],
+    "processingTime": "Instant to a few days post-e-KYC approval (unverified)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://beneficiary.nha.gov.in/",
+    "verificationNote": "Check eligibility and state-specific co-branded schemes on nha.gov.in and beneficiary.nha.gov.in."
+  },
+  {
+    "id": "epfo-services",
+    "name": "EPFO Services",
+    "shortName": "EPFO",
+    "category": "Education & Employment",
+    "popular": false,
+    "authority": "Employees' Provident Fund Organisation (Ministry of Labour & Employment)",
+    "summary": "Activate UAN, view PF passbook, update KYC, transfer accounts, and submit online withdrawal or pension claims.",
+    "description": "EPFO manages Provident Fund, Pension (EPS), and Insurance (EDLI) accounts for salaried employees across India. Members can access passbooks, KYC updates, and online claims using their Universal Account Number (UAN).",
+    "eligibility": [
+      "Salaried employees contributing to EPF with an allotted Universal Account Number (UAN).",
+      "Active Aadhaar, PAN, and bank account KYC seeded to UAN for online claims."
+    ],
+    "documents": [
+      {
+        "id": "epfo-uan",
+        "name": "Universal Account Number (UAN)",
+        "description": "12-digit UAN provided by your employer.",
+        "required": true
+      },
+      {
+        "id": "epfo-aadhaar",
+        "name": "Aadhaar & PAN Card",
+        "description": "Seeded and verified against UAN for e-Sign and tax compliance.",
+        "required": true,
+        "requiresImageUpload": true
+      },
+      {
+        "id": "epfo-bank",
+        "name": "Bank Account Passbook / Cancelled Cheque",
+        "description": "Account linked to UAN for NEFT claim settlement.",
+        "required": true,
+        "requiresImageUpload": true
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Activate UAN on Unified Portal",
+        "description": "Visit unifiedportal-mem.epfindia.gov.in, click Activate UAN, and verify with Aadhaar-linked mobile OTP.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Verify Seeded KYC Details",
+        "description": "Confirm Aadhaar, PAN, and bank IFSC details under the Manage -> KYC menu.",
+        "estimatedTime": "5 mins"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Check Passbook Balance",
+        "description": "Log in to passbook.epfindia.gov.in using your UAN and password to review monthly contributions.",
+        "estimatedTime": "3 mins"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Submit Online Claim (If Needed)",
+        "description": "Select Online Services -> Claim (Form 31, 19, 10C, or 10D) and authenticate via Aadhaar OTP.",
+        "estimatedTime": "10 mins"
+      }
+    ],
+    "fees": [
+      {
+        "label": "UAN Activation, Passbook & Online Claims",
+        "amount": "Free",
+        "verified": true
+      }
+    ],
+    "processingTime": "Typically 3–20 working days for online claim settlement (unverified)",
+    "processingTimeVerified": false,
+    "officialPortal": "https://www.epfindia.gov.in/",
+    "verificationNote": "All official EPFO member services on epfindia.gov.in are free of charge."
+  }
+]

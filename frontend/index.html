@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CivicAssist – Government Services Made Simple</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand-text" data-nav="home">CivicAssist</a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <button type="button" class="nav-link active" data-nav="home">Home</button>
+        <button type="button" class="nav-link" data-nav="explore">Explore Services</button>
+        <button type="button" class="nav-link" data-nav="guide">Application Guide</button>
+        <button type="button" class="nav-link" data-nav="checklist">Document Checklist</button>
+        <button type="button" class="nav-link" data-nav="saved">
+          Saved Services <span class="nav-badge" id="saved-count-badge">0</span>
+        </button>
+        <button type="button" class="nav-link" data-nav="about">About</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div id="global-status" class="container status-banner hidden" role="status" aria-live="polite"></div>
+
+    <section id="section-home" class="page-section active" data-section="home">
+      <div class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="pill-tag">Citizen Guidance Platform</span>
+            <h1>Government Services Made Simple</h1>
+            <p class="hero-subtitle">
+              Navigate official Indian government portals with clarity. Check verified document checklists,
+              step-by-step application guides, eligibility rules, and direct official links in one place.
+            </p>
+            <form id="home-search-form" class="hero-search" role="search">
+              <input
+                type="search"
+                id="home-search-input"
+                placeholder="Search services (e.g., PAN Card, Passport, Ration Card, EPFO)..."
+                aria-label="Search government services"
+              >
+              <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-secondary" data-nav="explore">Browse All 12 Services</button>
+              <button type="button" class="btn btn-ghost" data-nav="checklist">Open Document Checklist</button>
+            </div>
+          </div>
+          <div class="hero-stats-card">
+            <div class="stat-item">
+              <strong id="stat-total-services">12</strong>
+              <span>Essential Services</span>
+            </div>
+            <div class="stat-item">
+              <strong id="stat-total-categories">5</strong>
+              <span>Service Categories</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Client-Side Privacy</span>
+            </div>
+            <p class="stat-note">
+              Your checklists, bookmarks, and document previews stay strictly on your device.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="section-header">
+          <div>
+            <h2>Popular Services</h2>
+            <p>Quick access to frequently requested citizen identity and travel services.</p>
+          </div>
+          <button type="button" class="btn btn-outline" data-nav="explore">View All Services</button>
+        </div>
+        <div id="home-popular-grid" class="card-grid"></div>
+      </div>
+
+      <div class="container section-block">
+        <div class="section-header">
+          <div>
+            <h2>Browse by Category</h2>
+            <p>Filter government services by department and citizen lifecycle need.</p>
+          </div>
+        </div>
+        <div id="home-categories-grid" class="category-grid"></div>
+      </div>
+    </section>
+
+    <section id="section-explore" class="page-section" data-section="explore">
+      <div class="container section-block">
+        <div class="page-header">
+          <div>
+            <h1>Explore Government Services</h1>
+            <p>Search by service name, document, or authority, and bookmark services for later.</p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <form id="explore-search-form" class="search-box" role="search">
+            <input
+              type="search"
+              id="explore-search-input"
+              placeholder="Search services by name, keyword, or document..."
+              aria-label="Filter government services"
+            >
+            <button type="submit" class="btn btn-primary">Search</button>
+            <button type="button" id="explore-reset-btn" class="btn btn-outline">Reset</button>
+          </form>
+          <div id="explore-category-filters" class="filter-pills" role="group" aria-label="Filter by category"></div>
+        </div>
+
+        <div id="explore-results-meta" class="results-meta"></div>
+        <div id="explore-services-grid" class="card-grid"></div>
+      </div>
+    </section>
+
+    <section id="section-details" class="page-section" data-section="details">
+      <div class="container section-block">
+        <div class="breadcrumb-row">
+          <button type="button" class="btn btn-ghost" id="details-back-btn">Back to Explore Services</button>
+        </div>
+        <div id="service-details-container"></div>
+      </div>
+    </section>
+
+    <section id="section-guide" class="page-section" data-section="guide">
+      <div class="container section-block">
+        <div class="page-header">
+          <div>
+            <h1>Application Guide</h1>
+            <p>Follow numbered steps and track your progress across each government service.</p>
+          </div>
+          <div class="selector-group">
+            <label for="guide-service-select">Select Service</label>
+            <select id="guide-service-select" class="select-input"></select>
+          </div>
+        </div>
+
+        <div id="guide-progress-card" class="progress-card"></div>
+        <div id="guide-steps-list" class="steps-list"></div>
+      </div>
+    </section>
+
+    <section id="section-checklist" class="page-section" data-section="checklist">
+      <div class="container section-block">
+        <div class="page-header">
+          <div>
+            <h1>Document Checklist &amp; Local Previews</h1>
+            <p>
+              Verify required documents before visiting an official portal. Optionally preview document images locally on your device.
+            </p>
+          </div>
+          <div class="selector-group">
+            <label for="checklist-service-select">Select Service</label>
+            <select id="checklist-service-select" class="select-input"></select>
+          </div>
+        </div>
+
+        <div id="checklist-summary-card" class="progress-card"></div>
+        <div id="checklist-items-container" class="checklist-list"></div>
+
+        <div class="privacy-notice">
+          <strong>Local-Only Document Previews:</strong> Uploaded images are validated and previewed exclusively in your browser memory.
+          No sensitive identity documents are transmitted to or stored on CivicAssist servers.
+        </div>
+      </div>
+    </section>
+
+    <section id="section-saved" class="page-section" data-section="saved">
+      <div class="container section-block">
+        <div class="page-header">
+          <div>
+            <h1>Saved Services</h1>
+            <p>Your bookmarked services are saved automatically in this browser for quick access.</p>
+          </div>
+          <button type="button" class="btn btn-outline" id="clear-saved-btn">Clear All Bookmarks</button>
+        </div>
+        <div id="saved-services-grid" class="card-grid"></div>
+      </div>
+    </section>
+
+    <section id="section-about" class="page-section" data-section="about">
+      <div class="container section-block">
+        <div class="page-header">
+          <div>
+            <h1>About CivicAssist</h1>
+            <p>Transparent citizen guidance for navigating Indian public services.</p>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <article class="info-card">
+            <h2>Project Mission</h2>
+            <p>
+              CivicAssist helps citizens understand eligibility rules, required documents, official application steps,
+              and verified government portal URLs without clutter or dark patterns.
+            </p>
+            <p>
+              With built-in local checklists, step progress tracking, and device-only document image previews,
+              applicants can prepare everything before visiting official portals or service centres.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h2>Privacy &amp; Data Handling</h2>
+            <ul class="clean-list">
+              <li>Service metadata is served from a lightweight JSON catalog over a REST API.</li>
+              <li>Bookmarks, checklist completion, and guide progress are persisted locally in <code>localStorage</code>.</li>
+              <li>Document image previews use the browser's native file picker and stay solely on your device.</li>
+            </ul>
+          </article>
+
+          <article class="info-card full-span disclaimer-card">
+            <h2>Official Sources &amp; Disclaimer</h2>
+            <p>
+              CivicAssist is an informational guidance tool and is not affiliated with any government ministry,
+              state department, or authorised agency. Government fees, processing timelines, and state-level document
+              rules can change periodically.
+            </p>
+            <p>
+              Any fee or processing estimate that depends on state rules or recent circulars is clearly marked as
+              unverified. Always verify final fees, forms, and eligibility on the official government portal linked
+              on each service page before making any payment.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>CivicAssist</strong>
+        <p>Government Services Made Simple. Informational citizen guide with official portal links.</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-link" data-nav="home">Home</button>
+        <button type="button" class="footer-link" data-nav="explore">Explore Services</button>
+        <button type="button" class="footer-link" data-nav="guide">Application Guide</button>
+        <button type="button" class="footer-link" data-nav="checklist">Document Checklist</button>
+        <button type="button" class="footer-link" data-nav="saved">Saved Services</button>
+        <button type="button" class="footer-link" data-nav="about">About &amp; Disclaimer</button>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
